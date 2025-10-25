@@ -1,0 +1,636 @@
+:root {
+    --primarycolor: gray;
+    --secindarcolor: white;
+    --threecolor: #eee;
+    --fourcolor: #aaa;
+    --fivecolor: blueviolet;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Raleway', sans-serif;
+
+}
+
+/* property hero */
+
+.hero {
+    position: relative;
+    background-image: url(../ahmadmohsen/images/banner-bg.png);
+    background-size: cover;
+    background-position: center bottom;
+}
+
+.hero .row {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero .row .card {
+    border: 1px solid var(--secindarcolor);
+    box-shadow: 2px 2px 1px var(--fourcolor);
+    background-color: var(--secindarcolor);
+    border-radius: 10px;
+    width: 350px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.hero .prag {
+    width: 600px;
+    height: 210px;
+    position: absolute;
+    top: 170px;
+    left: 370px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--secindarcolor);
+}
+
+.hero .prag .mr {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+}
+
+.hero .navbar-nav .op {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    
+    cursor: pointer;
+}
+
+.hero .prag .btn {
+    width: 190px;
+    height: 60px;
+    background-color: rgba(165, 42, 42, 0.822);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.hero .row .im {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fivecolor);
+    border-radius: 50%;
+}
+
+.hero .row .im img {
+    background-size: cover;
+
+}
+
+.hero .navbar .navbar-nav {
+    width: 900px;
+    position: absolute;
+    display: flex;
+    justify-content: space-evenly;
+    right: 0;
+    margin-left: 10px;
+}
+
+.hero a span {
+    color: rgba(165, 42, 42, 0.822);
+
+}
+
+.navbar {
+    left: 90px;
+    top: 50px;
+    width: 1150px;
+    height: 55px;
+    background-color: var(--secindarcolor);
+    border-radius: 30px;
+    position: relative;
+}
+
+.navbar .logo-img {
+    padding-left: 20px;
+}
+
+/* property hero1 */
+
+.hero1 {
+    background-color: var(--secindarcolor);
+    padding-top: 50px;
+}
+
+
+.hero1 .row .c {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero1 .row .c .img {
+    width: 270px;
+    height: 270px;
+
+}
+
+.hero1 .row .c .img img {
+    background-size: cover;
+}
+
+.hero1 .row .c p {
+    color: var(--primarycolor);
+}
+
+.hero1 .row {
+    padding-bottom: 70px;
+}
+
+.hero1 .row .c {
+    padding-top: 30px;
+}
+
+.hero1 .row .c h3 {
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+.hero1 .c1 {
+    width: 600px;
+}
+
+.hero1 .row .c .text {
+    width: 550px;
+
+}
+
+/* property hero2 */
+
+.hero2 {
+    background-image: url(../ahmadmohsen/images/work-process-bg.png);
+    background-size: cover;
+    height: 100vh;
+}
+
+.hero2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.hero2 .text {
+    color: var(--secindarcolor);
+    width: 600px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero2 .row .card1 {
+    width: 170px;
+    height: 220px;
+    display: flex;
+    background-color: var(--secindarcolor);
+    border-radius: 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    box-shadow: 9px 9px 3px rgba(209, 207, 207, 0.397);
+}
+
+.hero2 .row .card1 .img {
+    padding-top: 20px;
+}
+
+.hero2 .row .card1 p {
+    color: var(--primarycolor);
+}
+
+/* property hero3 */
+
+.hero3 {
+    background-color: var(--threecolor);
+    padding-top: 50px;
+    position: relative;
+}
+
+.hero3 .row {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero3 .row .card2 {
+    width: 350px;
+    height: 280px;
+    background-color: var(--secindarcolor);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+.hero3 .text {
+    color: black;
+    width: 600px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 400px;
+}
+
+.hero3 .row .card2 .ig {
+    width: 50px;
+    height: 50px;
+    margin-left: 140px;
+}
+
+.hero3 .row .card2 .marg {
+    display: flex;
+}
+
+.hero3 .row .card2 .marg .text-card span {
+
+    color: palevioletred;
+}
+
+.hero3 .row .card2 .marg .bor {
+    background-color: var(--fourcolor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 20px
+}
+
+.hero3 .text .mar {
+    padding-top: 15px;
+    line-height: 7px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* proprety hero4 */
+
+.hero4 {
+    background-color: #ddd;
+    position: relative;
+    padding-top: 150px;
+}
+
+.hero4 .row {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero4 .text {
+    color: black;
+    width: 600px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 400px;
+}
+
+.hero4 .text .mar {
+    line-height: 7px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero4 .card4 {
+    width: 300px;
+    height: 520px;
+    margin-right: 55px;
+    background-color: var(--secindarcolor);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.hero4 .card4 .bttn {
+    width: 250px;
+    height: 90px;
+    color: var(--secindarcolor);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    background-color: var(--fivecolor);
+    padding-top: 15px;
+}
+
+.hero4 .card4 .bttn1 {
+    width: 250px;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    padding-top: 15px;
+    background-color: rgba(165, 42, 42, 0.822);
+    color: var(--secindarcolor);
+}
+
+.hero4 .card4 .bt {
+    width: 160px;
+    height: 40px;
+    color: var(--secindarcolor);
+    background-color: var(--fivecolor);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero4 .card4 .under {
+    text-decoration: line-through;
+}
+
+/* proprety hero5 */
+
+.hero5 {
+    background-image: url("../ahmadmohsen/images/fun-facts-bg.png");
+    background-repeat: no-repeat;
+}
+
+.hero5 .row1 {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--secindarcolor);
+}
+
+.hero5 .row1 .tex,
+.ig {
+    margin-right: 50px;
+}
+
+.hero5 .row1 .tex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero5 .row1 .mp {
+    height: 40px;
+    padding-bottom: 9px;
+}
+
+/* proprety hero6 */
+
+.hero6 {
+    background-color: var(--secindarcolor);
+    position: relative;
+    padding-top: 150px;
+}
+
+.hero6 .row {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero6 .text {
+    color: black;
+    width: 600px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 400px;
+}
+
+.hero6 .ma {
+    line-height: 10px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero6 .mar {
+    line-height: 10px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero6 .card7 {
+    width: 400px;
+    height: 560px;
+    margin-right: 20px;
+    background-color: var(--secindarcolor);
+    border-radius: 25px;
+    padding: 0;
+    position: relative;
+}
+
+.hero6 .row .card7 .potho {
+    width: 100%;
+    height: 50%;
+
+}
+
+.hero6 .row .card7 .potho img {
+    width: 100%;
+    height: 100%;
+}
+
+.hero6 .row .card7 .l {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero6 .card7 .bt {
+    width: 160px;
+    height: 40px;
+    color: var(--secindarcolor);
+    background-color: var(--fivecolor);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* property hero7 */
+
+.hero7 {
+    background-color: var(--threecolor);
+    position: relative;
+    padding-top: 150px;
+}
+
+.hero7 .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero7 .text {
+    color: black;
+    width: 600px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 60px;
+    left: 400px;
+}
+
+.hero7 .mar {
+    color: var(--primarycolor);
+    line-height: 10px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero7 .marr {
+    line-height: 5px;
+    color: var(--primarycolor);
+}
+
+.hero7 .row {
+    height: 100vh;
+    display: flex;
+}
+
+.hero7 .row .col1 {
+    width: 400px;
+    height: 300px;
+    margin-right: 100px;
+}
+
+.hero7 .row .col2 {
+    width: 600px;
+    height: 300px;
+}
+
+.hero7 .row .col2 input {
+    width: 250px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+::placeholder {
+    color: var(--primarycolor);
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.hero7 .row .col2 textarea {
+    border-radius: 20px;
+    border: none;
+    width: 530px;
+    height: 100px;
+
+}
+
+.hero7 .bt {
+    width: 160px;
+    height: 40px;
+    color: var(--secindarcolor);
+    background-color: var(--fivecolor);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* property hero8 */
+
+.hero8 {
+    background-image: url("../ahmadmohsen/images/work-process-bg.png");
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.hero8 .icon {
+    display: flex;
+    width: 350px;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.hero8 .hrr {
+    width: 70%;
+    height: 1px;
+    background-color: var(--secindarcolor);
+}
+
+.hero8 .img-icon img {
+    width: 40px;
+    height: 40px;
+    background-size: cover;
+}
